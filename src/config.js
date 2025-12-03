@@ -8,7 +8,8 @@ const ConfigSchema = {
   startDelayed: { type: 'boolean', default: false },
   vpaidEnabled: { type: 'boolean', default: true },
   vpaidPropertiesAllowedBeforeAdLoaded: { type: 'boolean', default: true },
-  omAccessMode: { type: 'string', default: 'full' }
+  omAccessMode: { type: 'string', default: 'full' },
+  contentUrl: { type: 'string', default: 'itemIds=123;456&beforeItemIds=333,123&afterItemIds=456,444,555' }
 }
 
 const isUnset = value => value == null || value === false || value === ''

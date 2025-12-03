@@ -22,3 +22,6 @@ yarn-error.log*
 
 .envrc
 .idea/
+
+/public/fixtures/omid/local/*
+/public/fixtures/vast/local/*

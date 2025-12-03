@@ -1,19 +1,12 @@
 {
   "root": true,
-  "extends": [
-    "eslint:recommended",
-    "plugin:react/recommended",
-    "standard"
-  ],
+  "extends": ["eslint:recommended", "plugin:react/recommended", "standard"],
   "parserOptions": {
     "ecmaFeatures": {
       "jsx": true
     }
   },
-  "plugins": [
-    "react",
-    "simple-import-sort"
-  ],
+  "plugins": ["react", "simple-import-sort"],
   "settings": {
     "react": {
       "version": "detect"
@@ -23,7 +16,9 @@
     "react/display-name": "off",
     "react/prop-types": "off",
     "simple-import-sort/imports": "error",
-    "simple-import-sort/exports": "error"
+    "simple-import-sort/exports": "error",
+    "quotes": ["error", "single"],
+    "semi": ["error", "always"]
   },
   "env": {
     "browser": true

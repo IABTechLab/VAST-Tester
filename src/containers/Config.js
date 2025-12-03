@@ -107,6 +107,11 @@ class Config extends React.Component {
                 defaultValue={this.state.omAccessMode}
                 onChange={this._onChange('omAccessMode')}
               />
+              <TextInput
+                label="Content URL"
+                defaultValue={this.state.contentUrl}
+                onChange={this._onChange('contentUrl')}
+              />
             </Fieldset>
           </form>
         </div>

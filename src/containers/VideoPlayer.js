@@ -67,6 +67,7 @@ const VideoPlayer = ({
     <div className="video-player-main">
       <div className="video-player-inner">
         <video
+          controls
           id={VIDEO_ELEMENT_ID}
           src={videoSrc}
           muted={videoMuted}

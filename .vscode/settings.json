@@ -1,0 +1,6 @@
+{
+  "prettier.enable": false,
+  "prettier.singleQuote": true,
+  "eslint.codeActionsOnSave.rules": null,
+  "eslint.format.enable": true
+}

@@ -10,7 +10,7 @@ const configEpic = action$ =>
     mergeMap(({ payload: config }) => {
       const actions = [endTest()]
       if (config != null) {
-        actions.push(startTest(config.omAccessMode))
+        actions.push(startTest(config.omAccessMode, config.contentUrl))
       }
       return $of(...actions)
     })
