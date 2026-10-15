@@ -8,9 +8,13 @@
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
+.env
+.env.*
+!.env.example
 .env.local
 .env.development.local
 .env.test.local
@@ -22,3 +26,26 @@ yarn-error.log*
 
 .envrc
 .idea/
+
+# TypeScript / Vite build output
+*.tsbuildinfo
+/vite.config.js
+/vite.config.d.ts
+
+# Playwright
+/test-results
+/workshop-report
+/playwright-report
+/blob-report
+/playwright/.cache
+/demo-output
+
+# Local-only development material, not part of the published package
+/DEMO-SCRIPT.md
+/vo recordings/
+/.wrangler/
+
+/*.mp4
+/*.mov
+
+/dist-e2e*/

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="4.1">
+  <Ad id="companion-banner-1" sequence="1">
+    <InLine>
+      <AdSystem version="1.0">vast-tester</AdSystem>
+      <AdServingId>companion-banner-1</AdServingId>
+      <AdTitle>companion banner scenario</AdTitle>
+      <Impression><![CDATA[https://example.com/impression]]></Impression>
+      <Creatives>
+        <Creative id="companion-creative-1">
+          <UniversalAdId idRegistry="Ad-ID">COMP-8465</UniversalAdId>
+          <Linear>
+            <Duration>00:00:15</Duration>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://example.com/start]]></Tracking>
+              <Tracking event="firstQuartile"><![CDATA[https://example.com/first-quartile]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://example.com/midpoint]]></Tracking>
+              <Tracking event="thirdQuartile"><![CDATA[https://example.com/third-quartile]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://example.com/complete]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://example.com/clickthrough]]></ClickThrough>
+            </VideoClicks>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/webm" width="640" height="360" bitrate="800"><![CDATA[/fixtures/video/360p30.webm]]></MediaFile>
+              <MediaFile delivery="progressive" type="video/mp4" width="640" height="360" bitrate="1200"><![CDATA[/fixtures/video/360p30.mp4]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+          <CompanionAds>
+            <Companion id="companion-1" width="300" height="250">
+              <StaticResource creativeType="image/png"><![CDATA[https://dummyimage.com/300x250/e6e6e6/111111.png&text=Companion+Banner]]></StaticResource>
+              <CompanionClickThrough><![CDATA[https://example.com/companion-click]]></CompanionClickThrough>
+              <CompanionClickTracking id="companion-click-track-1"><![CDATA[https://example.com/companion-click-track]]></CompanionClickTracking>
+            </Companion>
+          </CompanionAds>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>

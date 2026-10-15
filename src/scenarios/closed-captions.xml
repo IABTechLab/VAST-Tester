@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="4.2">
+  <Ad id="closed-captions-1" sequence="1">
+    <InLine>
+      <AdSystem version="1.0">vast-tester</AdSystem>
+      <AdServingId>closed-captions-1</AdServingId>
+      <AdTitle>closed captions scenario</AdTitle>
+      <Impression><![CDATA[https://example.com/impression]]></Impression>
+      <Creatives>
+        <Creative id="captions-creative-1" adId="captions-2447226">
+          <UniversalAdId idRegistry="Ad-ID">CAPTIONS-8465</UniversalAdId>
+          <Linear>
+            <Duration>00:00:15</Duration>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://example.com/start]]></Tracking>
+              <Tracking event="firstQuartile"><![CDATA[https://example.com/first-quartile]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://example.com/midpoint]]></Tracking>
+              <Tracking event="thirdQuartile"><![CDATA[https://example.com/third-quartile]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://example.com/complete]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://example.com/clickthrough]]></ClickThrough>
+            </VideoClicks>
+            <MediaFiles>
+              <ClosedCaptionFiles>
+                <ClosedCaptionFile type="text/srt" language="en"><![CDATA[https://example.com/captions/en.srt]]></ClosedCaptionFile>
+                <ClosedCaptionFile type="text/vtt" language="es"><![CDATA[https://example.com/captions/es.vtt]]></ClosedCaptionFile>
+              </ClosedCaptionFiles>
+              <MediaFile delivery="progressive" type="video/webm" width="640" height="360" bitrate="800"><![CDATA[/fixtures/video/360p30.webm]]></MediaFile>
+              <MediaFile delivery="progressive" type="video/mp4" width="640" height="360" bitrate="1200"><![CDATA[/fixtures/video/360p30.mp4]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
